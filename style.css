@@ -1,0 +1,293 @@
+:root {
+  --primary: #ffffff;
+  --secondary-bg: #e6e6e6;
+  --blue-bg: #0c70ac;
+  --dark-blue-bg: #001c2d;
+  --secondary-text: #000000;
+  --grey-text: #7c7c7c;
+  --hover-color: #f4de1f;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  color: var(--secondary-text);
+}
+
+.container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 150px;
+}
+
+.header {
+  background-color: var(--blue-bg);
+  width: 100%;
+  height: 150px;
+  border-bottom: 1px solid white;
+  display: flex;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+
+.header__container {
+  max-width: 1920px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__nav-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 95px;
+  font-size: 24px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.home__link {
+  color: var(--hover-color);
+}
+
+.main {
+  background-color: #0c70ac;
+}
+
+.main__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main__text-wrapper {
+  max-width: 665px;
+  flex: 1;
+}
+
+.main__title {
+  font-size: 64px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.main__subtitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+  opacity: 0.5;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.main__img {
+  max-width: 510px;
+  flex: 1;
+}
+
+.destinations {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.destinations__container > h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.destinations__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.destinations__card {
+  text-align: center;
+}
+
+.destinations__card img {
+  width: 100%;
+  height: 342px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.destinations__card h3 {
+  margin: 20px 0 0;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.destinations__card p {
+  margin: 10px 0 0;
+  font-size: 24px;
+}
+
+.destinations__card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #999999;
+  font-size: 24px;
+  text-decoration: underline;
+}
+
+.blog {
+  width: 100%;
+  background-color: #e6e6e6;
+  padding-bottom: 80px;
+  padding-top: 80px;
+}
+
+.blog__title {
+  margin: 0 0 50px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.blog__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog__card {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.blog__img {
+  display: block;
+  width: 100%;
+  height: 342px;
+  object-fit: cover;
+}
+
+.blog__content {
+  padding: 25px 40px 50px;
+}
+
+.blog__date {
+  display: block;
+  font-weight: 600;
+  color: var(--grey-text);
+}
+
+.blog__heading {
+  margin: 25px 0 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.blog__text {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--grey-text);
+}
+
+.footer {
+  background-color: #001c2d;
+  color: #ffffff;
+}
+
+.footer__content {
+  display: flex;
+  gap: 270px;
+  padding: 75px 0 80px;
+}
+
+.footer__gallery h2 {
+  margin: 0 0 50px;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.footer__images {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  gap: 30px;
+}
+
+.footer__images img {
+  display: block;
+  aspect-ratio: 1/1;
+  width: 100%;
+  object-fit: cover;
+}
+
+.footer__links h2 {
+  margin: 0 0 50px;
+
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.footer__links-list {
+  display: grid;
+  grid-template-columns: 252px 252px;
+  column-gap: 197px;
+}
+
+.footer__links-list > div {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.footer__links-list a {
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.footer__bottom {
+  border-top: 1px solid #ffffff;
+  padding: 63px 0;
+}
+
+.footer__bottom p {
+  color: var(--primary);
+  opacity: 0.5;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
